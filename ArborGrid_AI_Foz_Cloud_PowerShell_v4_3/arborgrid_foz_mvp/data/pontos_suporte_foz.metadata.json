@@ -1,0 +1,18 @@
+{
+  "source_file": "Todos_PS_GEO.csv",
+  "source_sha256": "a42c9415c5ac5e15547be86c1567a0e4f4b994e0bd6c0f2714b67a4f92ce31fa",
+  "source_rows": 3525317,
+  "municipality": "Foz do Iguaçu",
+  "ibge_code": "4108304",
+  "selected_rows": 44486,
+  "source_coordinate_format": "vírgula decimal",
+  "output_coordinate_format": "ponto decimal com 7 casas",
+  "source_crs": "SIRGAS 2000 (EPSG:4674)",
+  "generated_at_utc": "2026-08-18T12:17:52.997130+00:00",
+  "data_truth": {
+    "Ativo": "real da base fornecida",
+    "Latitude": "real da base fornecida",
+    "Longitude": "real da base fornecida",
+    "vegetation_lidar_solar": "não presentes; simulados apenas no piloto"
+  }
+}

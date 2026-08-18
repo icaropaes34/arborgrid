@@ -1,0 +1,12 @@
+ArborGrid AI 4.3.0-CLOUD-POWERSHELL
+
+Pacote Foz do Iguaçu com 44.486 coordenadas PS incluídas em:
+data/pontos_suporte_foz.csv
+
+Esta versão não contém fallback para os oito pontos fictícios antigos.
+Sob vento acima de 50 km/h, pontos com LiDAR entre 2 m e 5 m passam a
+Alerta Preventivo. A faixa superior é ajustável no painel.
+
+No Windows, use os comandos de COMANDOS_POWERSHELL.md.
+
+Para gerar um link público, siga DEPLOY_STREAMLIT_CLOUD.md.
